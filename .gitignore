@@ -1,5 +1,4 @@
 # Environment variables
-.env
 token.pickle
 
 # Google credentials
@@ -19,7 +18,6 @@ dist/
 *.egg-info/
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -33,3 +31,5 @@ Thumbs.db
 *.log
 
 
+config.bat
+node_modules
